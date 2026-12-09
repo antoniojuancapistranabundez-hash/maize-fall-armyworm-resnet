@@ -8,10 +8,10 @@
 * [Descripción general](#descripción-general)
 * [Contexto de la investigación](#contexto-de-la-investigación)
 * [Descripción del conjunto de datos](#descripción-del-conjunto-de-datos)
-* [4. Preprocesamiento y aumento de imágenes](#4-preprocesamiento-y-aumento-de-imágenes)
-* [5. Arquitecturas de aprendizaje profundo](#5-arquitecturas-de-aprendizaje-profundo)
-* [6. Métricas de evaluación](#6-métricas-de-evaluación)
-* [7. Resultados experimentales](#7-Resultados-experimentales)
+* [Preprocesamiento y aumento de imágenes](#preprocesamiento-y-aumento-de-imágenes)
+* [Arquitecturas de aprendizaje profundo](#arquitecturas-de-aprendizaje-profundo)
+* [Métricas de evaluación](#métricas-de-evaluación)
+* [Resultados experimentales](#Resultados-experimentales)
 
 
 # Descripción general
@@ -57,7 +57,7 @@ El conjunto de datos se dividió mediante muestreo estratificado:
 | Prueba | 15% | 375 |
 | **Total** | 100% | **2,500** |
 
-# 4. Preprocesamiento y aumento de imágenes
+# Preprocesamiento y aumento de imágenes
 
 Todas las imágenes se redimensionaron a 224 × 224 píxeles para proporcionar una resolución de entrada uniforme a las arquitecturas preentrenadas.
 
@@ -67,7 +67,7 @@ El aumento de datos se aplicó exclusivamente al subconjunto de entrenamiento co
 
 Las transformaciones incluyeron: Recorte aleatorio y redimensionamiento, Rotación, Traslación, Escalado, Inversión horizontal, Ajuste de brillo, Ajuste de contraste, Ajuste de saturación y tono, Desenfoque gaussiano.
 
-# 5. Arquitecturas de aprendizaje profundo
+# Arquitecturas de aprendizaje profundo
 
 Se evaluaron cuatro arquitecturas ResNet preentrenadas:
 
@@ -112,7 +112,7 @@ Las cuatro arquitecturas se entrenaron utilizando un protocolo experimental idé
 | Dropout| 0,30 |
 | Umbral de decisión| 0,50 |
 
-# 6. Métricas de evaluación
+# Métricas de evaluación
 
 Los modelos se evaluaron utilizando el subconjunto de prueba independiente.
 
@@ -136,7 +136,7 @@ Se consideraron las siguientes métricas:
 
 La clase «plaga» (etiqueta 1) se definió como la clase positiva.
 
-# 7. Resultados experimentales
+# Resultados experimentales
 
 La siguiente tabla resume el rendimiento de clasificación obtenido por las cuatro arquitecturas.
 
