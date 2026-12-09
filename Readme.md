@@ -7,7 +7,7 @@
 
 * [Descripción general](#descripción-general)
 * [Contexto de la investigación](#contexto-de-la-investigación)
-* [3. Descripción del conjunto de datos](#3-descripción-del-conjunto-de-datos)
+* [Descripción del conjunto de datos](#descripción-del-conjunto-de-datos)
 * [4. Preprocesamiento y aumento de imágenes](#4-preprocesamiento-y-aumento-de-imágenes)
 * [5. Arquitecturas de aprendizaje profundo](#5-arquitecturas-de-aprendizaje-profundo)
 * [6. Métricas de evaluación](#6-métricas-de-evaluación)
@@ -36,7 +36,7 @@ Esta investigación explora técnicas de aprendizaje profundo (*deep learning*) 
 
 Área de estudio: Jojutla, Tlaltizapán, Tlaquiltenango y Xochitepec, Morelos, México.
 
-# 3. Descripción del conjunto de datos
+# Descripción del conjunto de datos
 
 El conjunto de datos experimental consta de 2500 imágenes de campo distribuidas equitativamente entre dos clases.
 
