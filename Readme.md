@@ -6,7 +6,7 @@
 # Contenido
 
 * [Descripción general](#descripción-general)
-* [2. Contexto de la investigación](#2-contexto-de-la-investigación)
+* [Contexto de la investigación](#contexto-de-la-investigación)
 * [3. Descripción del conjunto de datos](#3-descripción-del-conjunto-de-datos)
 * [4. Preprocesamiento y aumento de imágenes](#4-preprocesamiento-y-aumento-de-imágenes)
 * [5. Arquitecturas de aprendizaje profundo](#5-arquitecturas-de-aprendizaje-profundo)
@@ -28,7 +28,7 @@ Sano (0): Imágenes de maíz sin daños visibles asociados a dicha plaga.
 
 El objetivo es determinar qué arquitectura ResNet ofrece el mejor rendimiento de clasificación bajo un protocolo experimental común.
 
-# 2. Contexto de la investigación
+# Contexto de la investigación
 
 El gusano cogollero (*Spodoptera frugiperda*) representa una de las principales amenazas fitosanitarias para la producción de maíz. La identificación temprana de los daños que provoca es fundamental para facilitar el monitoreo de los cultivos y la toma de decisiones agrícolas.
 
