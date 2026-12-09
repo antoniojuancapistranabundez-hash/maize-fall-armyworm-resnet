@@ -5,7 +5,7 @@
 ***
 # Contenido
 
-* [Descripción general](-descripción-general)
+* [Descripción general](#-descripción-general)
 * [2. Contexto de la investigación](#2-contexto-de-la-investigación)
 * [3. Descripción del conjunto de datos](#3-descripción-del-conjunto-de-datos)
 * [4. Preprocesamiento y aumento de imágenes](#4-preprocesamiento-y-aumento-de-imágenes)
