@@ -5,7 +5,7 @@
 ***
 # Contenido
 
-* [1. Descripción general](#1-descripción-general)
+* [Descripción general](descripción-general)
 * [2. Contexto de la investigación](#2-contexto-de-la-investigación)
 * [3. Descripción del conjunto de datos](#3-descripción-del-conjunto-de-datos)
 * [4. Preprocesamiento y aumento de imágenes](#4-preprocesamiento-y-aumento-de-imágenes)
@@ -14,7 +14,7 @@
 * [7. Resultados experimentales](#7-Resultados-experimentales)
 
 
-# 1. Descripción general
+# Descripción general
 
 Este repositorio proporciona los recursos asociados y el flujo de trabajo experimental del estudio académico:
 
